@@ -1,0 +1,5 @@
+method,dataset,mIoU,accuracy,params,flops
+Baseline,DatasetA,72.1,83.4,45.2,120
+Ours,DatasetA,75.6,85.1,47.1,125
+Baseline,DatasetB,68.4,79.2,45.2,120
+Ours,DatasetB,71.3,81.0,47.1,125
